@@ -55,9 +55,8 @@ rueda-libre/
 ## Configurar Formspree
 
 1. Creá una cuenta en https://formspree.io y hacé clic en **+ New Form**.
-2. Copiá el ID que aparece en el endpoint (`https://formspree.io/f/abcdwxyz`, el ID es `abcdwxyz`).
-3. En `index.html`, reemplazá `TU_ID_FORMSPREE` por ese ID.
-4. El primer envío llega como confirmación a tu correo: aceptalo para activar el formulario.
+2. Copiá el ID que aparece en el endpoint (`https://formspree.io/f/mljnrlny`, el ID es `mljnrlny`).
+
 
 ## Autor
 

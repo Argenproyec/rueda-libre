@@ -4,7 +4,7 @@ Proyecto final de Front-End (e-commerce). **Rueda Libre** es una bicicletería d
 
 El sitio permite ver los productos, filtrarlos por categoría, agregarlos a un carrito, editar cantidades, eliminarlos y simular la compra. El carrito se guarda en `localStorage`, así que no se pierde al recargar ni al cerrar la página.
 
-**Sitio publicado:** https://TU_USUARIO.github.io/rueda-libre/
+**Sitio publicado:** https://Argenproyec.github.io/rueda-libre/
 
 ## Tecnologías
 
@@ -61,6 +61,6 @@ rueda-libre/
 
 ## Autor
 
-Leonardo Gabriel Troncoso. Tecnicatura Universitaria en Programación a Distancia, UTN.
+Leonardo Gabriel Troncoso. Talento Tech - Front End
 
 > Los productos, precios, reseñas y eventos son de ejemplo, creados para este proyecto.

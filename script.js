@@ -6,10 +6,7 @@
    3. Formulario de contacto: validación + envío a Formspree
    ========================================================= */
 
-// URL de la API de productos.
-// Por defecto se lee el JSON del propio sitio (funciona en GitHub Pages).
-// Alternativa como API REST externa con My JSON Server:
-// const URL_API = "https://my-json-server.typicode.com/TU_USUARIO/TU_REPO/productos";
+
 const URL_API = "data/productos.json";
 
 const CLAVE_CARRITO = "ruedaLibre.carrito";
